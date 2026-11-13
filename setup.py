@@ -15,7 +15,7 @@ import sys
 from setuptools import setup, find_packages
 
 NAME = "kubevirt-py"
-VERSION = "v1.10.0-beta.0-425-g47908d080e"
+VERSION = "v1.10.0-beta.0-615-g124c2a2e17"
 # To install the library, run the following
 #
 # python setup.py install

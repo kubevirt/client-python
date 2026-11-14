@@ -32,6 +32,7 @@ class V1MigrationConfiguration(object):
     """
     swagger_types = {
         'allow_auto_converge': 'bool',
+        'allow_migration_network_fallback': 'bool',
         'allow_post_copy': 'bool',
         'allow_workload_disruption': 'bool',
         'bandwidth_per_migration': 'IoK8sApimachineryPkgApiResourceQuantity',
@@ -52,6 +53,7 @@ class V1MigrationConfiguration(object):
 
     attribute_map = {
         'allow_auto_converge': 'allowAutoConverge',
+        'allow_migration_network_fallback': 'allowMigrationNetworkFallback',
         'allow_post_copy': 'allowPostCopy',
         'allow_workload_disruption': 'allowWorkloadDisruption',
         'bandwidth_per_migration': 'bandwidthPerMigration',
@@ -70,12 +72,13 @@ class V1MigrationConfiguration(object):
         'utility_volumes_timeout': 'utilityVolumesTimeout'
     }
 
-    def __init__(self, allow_auto_converge=None, allow_post_copy=None, allow_workload_disruption=None, bandwidth_per_migration=None, completion_timeout_per_gi_b=None, cross_cluster_network=None, decentralized_live_migration_datapath=None, disable_tls=None, match_se_linux_level_on_migration=None, max_downtime_ms=None, network=None, node_drain_taint_key=None, parallel_migrations_per_cluster=None, parallel_outbound_migrations_per_node=None, progress_timeout=None, unsafe_migration_override=None, utility_volumes_timeout=None):
+    def __init__(self, allow_auto_converge=None, allow_migration_network_fallback=None, allow_post_copy=None, allow_workload_disruption=None, bandwidth_per_migration=None, completion_timeout_per_gi_b=None, cross_cluster_network=None, decentralized_live_migration_datapath=None, disable_tls=None, match_se_linux_level_on_migration=None, max_downtime_ms=None, network=None, node_drain_taint_key=None, parallel_migrations_per_cluster=None, parallel_outbound_migrations_per_node=None, progress_timeout=None, unsafe_migration_override=None, utility_volumes_timeout=None):
         """
         V1MigrationConfiguration - a model defined in Swagger
         """
 
         self._allow_auto_converge = None
+        self._allow_migration_network_fallback = None
         self._allow_post_copy = None
         self._allow_workload_disruption = None
         self._bandwidth_per_migration = None
@@ -95,6 +98,8 @@ class V1MigrationConfiguration(object):
 
         if allow_auto_converge is not None:
           self.allow_auto_converge = allow_auto_converge
+        if allow_migration_network_fallback is not None:
+          self.allow_migration_network_fallback = allow_migration_network_fallback
         if allow_post_copy is not None:
           self.allow_post_copy = allow_post_copy
         if allow_workload_disruption is not None:
@@ -150,6 +155,29 @@ class V1MigrationConfiguration(object):
         """
 
         self._allow_auto_converge = allow_auto_converge
+
+    @property
+    def allow_migration_network_fallback(self):
+        """
+        Gets the allow_migration_network_fallback of this V1MigrationConfiguration.
+        AllowMigrationNetworkFallback specifies whether to fall back to the pod network when the configured migration network (Network) does not provide a usable IP. When false or unset, virt-handler and the synchronization controllers fail to start in that case. When true, they use the pod network instead. The value is read once at startup, so changing it rolls the virt-handler and synchronization-controller pods. Defaults to false.
+
+        :return: The allow_migration_network_fallback of this V1MigrationConfiguration.
+        :rtype: bool
+        """
+        return self._allow_migration_network_fallback
+
+    @allow_migration_network_fallback.setter
+    def allow_migration_network_fallback(self, allow_migration_network_fallback):
+        """
+        Sets the allow_migration_network_fallback of this V1MigrationConfiguration.
+        AllowMigrationNetworkFallback specifies whether to fall back to the pod network when the configured migration network (Network) does not provide a usable IP. When false or unset, virt-handler and the synchronization controllers fail to start in that case. When true, they use the pod network instead. The value is read once at startup, so changing it rolls the virt-handler and synchronization-controller pods. Defaults to false.
+
+        :param allow_migration_network_fallback: The allow_migration_network_fallback of this V1MigrationConfiguration.
+        :type: bool
+        """
+
+        self._allow_migration_network_fallback = allow_migration_network_fallback
 
     @property
     def allow_post_copy(self):

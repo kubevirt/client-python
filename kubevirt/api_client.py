@@ -73,7 +73,7 @@ class ApiClient(object):
             self.host = host
         self.cookie = cookie
         # Set default User-Agent.
-        self.user_agent = 'Swagger-Codegen/v1.10.0-beta.0-615-g124c2a2e17/python'
+        self.user_agent = 'Swagger-Codegen/v1.10.0-beta.0-625-g944a838cb3/python'
 
     @property
     def user_agent(self):

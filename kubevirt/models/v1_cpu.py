@@ -97,7 +97,7 @@ class V1CPU(object):
     def cores(self):
         """
         Gets the cores of this V1CPU.
-        Cores specifies the number of cores inside the vmi. Must be a value greater or equal 1.
+        Cores specifies the number of cores inside the vmi. Defaults to 1 if omitted or set to 0.
 
         :return: The cores of this V1CPU.
         :rtype: int
@@ -108,7 +108,7 @@ class V1CPU(object):
     def cores(self, cores):
         """
         Sets the cores of this V1CPU.
-        Cores specifies the number of cores inside the vmi. Must be a value greater or equal 1.
+        Cores specifies the number of cores inside the vmi. Defaults to 1 if omitted or set to 0.
 
         :param cores: The cores of this V1CPU.
         :type: int
@@ -281,7 +281,7 @@ class V1CPU(object):
     def sockets(self):
         """
         Gets the sockets of this V1CPU.
-        Sockets specifies the number of sockets inside the vmi. Must be a value greater or equal 1.
+        Sockets specifies the number of sockets inside the vmi. Defaults to 1 if omitted or set to 0. If cores, sockets and threads are all omitted or set to 0, sockets defaults to the CPU limit, if specified, or the CPU request, rounded up to the nearest integer.
 
         :return: The sockets of this V1CPU.
         :rtype: int
@@ -292,7 +292,7 @@ class V1CPU(object):
     def sockets(self, sockets):
         """
         Sets the sockets of this V1CPU.
-        Sockets specifies the number of sockets inside the vmi. Must be a value greater or equal 1.
+        Sockets specifies the number of sockets inside the vmi. Defaults to 1 if omitted or set to 0. If cores, sockets and threads are all omitted or set to 0, sockets defaults to the CPU limit, if specified, or the CPU request, rounded up to the nearest integer.
 
         :param sockets: The sockets of this V1CPU.
         :type: int
@@ -304,7 +304,7 @@ class V1CPU(object):
     def threads(self):
         """
         Gets the threads of this V1CPU.
-        Threads specifies the number of threads inside the vmi. Must be a value greater or equal 1.
+        Threads specifies the number of threads inside the vmi. Defaults to 1 if omitted or set to 0.
 
         :return: The threads of this V1CPU.
         :rtype: int
@@ -315,7 +315,7 @@ class V1CPU(object):
     def threads(self, threads):
         """
         Sets the threads of this V1CPU.
-        Threads specifies the number of threads inside the vmi. Must be a value greater or equal 1.
+        Threads specifies the number of threads inside the vmi. Defaults to 1 if omitted or set to 0.
 
         :param threads: The threads of this V1CPU.
         :type: int

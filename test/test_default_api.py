@@ -463,9 +463,9 @@ class TestDefaultApi(unittest.TestCase):
         """
         pass
 
-    def test_func17(self):
+    def test_func1(self):
         """
-        Test case for func17
+        Test case for func1
 
         
         """

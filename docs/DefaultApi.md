@@ -58,7 +58,7 @@ Method | HTTP request | Description
 [**delete_virtual_machine_clone**](DefaultApi.md#delete_virtual_machine_clone) | **DELETE** /apis/clone.kubevirt.io/v1beta1/virtualmachineclones/{name} | 
 [**delete_virtual_machine_cluster_instancetype**](DefaultApi.md#delete_virtual_machine_cluster_instancetype) | **DELETE** /apis/instancetype.kubevirt.io/v1beta1/virtualmachineclusterinstancetypes/{name} | 
 [**delete_virtual_machine_cluster_preference**](DefaultApi.md#delete_virtual_machine_cluster_preference) | **DELETE** /apis/instancetype.kubevirt.io/v1beta1/virtualmachineclusterpreferences/{name} | 
-[**func17**](DefaultApi.md#func17) | **GET** /healthz | 
+[**func1**](DefaultApi.md#func1) | **GET** /healthz | 
 [**func6**](DefaultApi.md#func6) | **GET** /openapi/v2 | 
 [**get_api_group_backup_kubevirt_io**](DefaultApi.md#get_api_group_backup_kubevirt_io) | **GET** /apis/backup.kubevirt.io/ | 
 [**get_api_group_clone_kubevirt_io**](DefaultApi.md#get_api_group_clone_kubevirt_io) | **GET** /apis/clone.kubevirt.io/ | 
@@ -3291,8 +3291,8 @@ No authorization required
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **func17**
-> func17()
+# **func1**
+> func1()
 
 
 
@@ -3310,9 +3310,9 @@ from pprint import pprint
 api_instance = kubevirt.DefaultApi()
 
 try: 
-    api_instance.func17()
+    api_instance.func1()
 except ApiException as e:
-    print("Exception when calling DefaultApi->func17: %s\n" % e)
+    print("Exception when calling DefaultApi->func1: %s\n" % e)
 ```
 
 ### Parameters

@@ -2,5 +2,5 @@
 "packageName": "kubevirt",
 "projectName": "kubevirt-py",
 "packageUrl": "https://github.com/kubevirt/client-python",
-"packageVersion": "v1.10.0-beta.0-1071-gaf1b6099f3"
+"packageVersion": "v1.10.0-beta.0-1109-g66a6103a34"
 }

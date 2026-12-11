@@ -6572,7 +6572,7 @@ class DefaultApi(object):
                                         _request_timeout=params.get('_request_timeout'),
                                         collection_formats=collection_formats)
 
-    def func17(self, **kwargs):
+    def func1(self, **kwargs):
         """
         Health endpoint
         This method makes a synchronous HTTP request by default. To make an
@@ -6581,7 +6581,7 @@ class DefaultApi(object):
         >>> def callback_function(response):
         >>>     pprint(response)
         >>>
-        >>> thread = api.func17(callback=callback_function)
+        >>> thread = api.func1(callback=callback_function)
 
         :param callback function: The callback function
             for asynchronous request. (optional)
@@ -6591,12 +6591,12 @@ class DefaultApi(object):
         """
         kwargs['_return_http_data_only'] = True
         if kwargs.get('callback'):
-            return self.func17_with_http_info(**kwargs)
+            return self.func1_with_http_info(**kwargs)
         else:
-            (data) = self.func17_with_http_info(**kwargs)
+            (data) = self.func1_with_http_info(**kwargs)
             return data
 
-    def func17_with_http_info(self, **kwargs):
+    def func1_with_http_info(self, **kwargs):
         """
         Health endpoint
         This method makes a synchronous HTTP request by default. To make an
@@ -6605,7 +6605,7 @@ class DefaultApi(object):
         >>> def callback_function(response):
         >>>     pprint(response)
         >>>
-        >>> thread = api.func17_with_http_info(callback=callback_function)
+        >>> thread = api.func1_with_http_info(callback=callback_function)
 
         :param callback function: The callback function
             for asynchronous request. (optional)
@@ -6625,7 +6625,7 @@ class DefaultApi(object):
             if key not in all_params:
                 raise TypeError(
                     "Got an unexpected keyword argument '%s'"
-                    " to method func17" % key
+                    " to method func1" % key
                 )
             params[key] = val
         del params['kwargs']
